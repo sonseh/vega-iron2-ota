@@ -1,4 +1,4 @@
-# 베가 아이언2 (IM-A910S/K/L, ef63) LineageOS 24.0 OTA
+# 베가 아이언2 (IM-A910S/K/L, ef63) LineageOS 24.0
 
 이 저장소는 베가 아이언2용 비공식 LineageOS 24.0(Android 17) 빌드의 OTA 업데이트 정보를 제공합니다.
 
